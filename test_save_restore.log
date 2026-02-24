@@ -1,0 +1,147 @@
+=== SAVE/RESTORE TEST ===
+
+SAVED CONFIG:
+{
+  "title": {
+    "text": "Test Project Title",
+    "x": 45,
+    "y": 92,
+    "size": 16,
+    "color": "#000000",
+    "font": "Arial",
+    "weight": "bold"
+  },
+  "xlabel": {
+    "text": "X Axis",
+    "x": 50,
+    "y": 8,
+    "size": 12,
+    "color": "#000000",
+    "font": "Arial",
+    "weight": "normal"
+  },
+  "ylabel": {
+    "text": "Y Axis",
+    "x": 8,
+    "y": 50,
+    "size": 12,
+    "color": "#000000",
+    "font": "Arial",
+    "weight": "normal",
+    "rotation": 90
+  },
+  "plot": {
+    "color": "#1f77b4",
+    "width": 2.0,
+    "start_row": 0,
+    "end_row": -1,
+    "x_col": "Focal Length",
+    "y_col": "Set %",
+    "label": "",
+    "x_file": "data.csv",
+    "y_file": "data.csv"
+  },
+  "xticks": {
+    "min": null,
+    "max": null,
+    "step": null,
+    "minor": null,
+    "visible": true,
+    "per_data": true
+  },
+  "yticks": {
+    "min": null,
+    "max": null,
+    "step": null,
+    "minor": null,
+    "visible": true,
+    "per_data": true
+  },
+  "xticks_data": {},
+  "yticks_data": {},
+  "canvas": {
+    "grid": true,
+    "facecolor": "#ffffff"
+  },
+  "legend": {
+    "show": true,
+    "location": "best",
+    "fontsize": 10,
+    "x": 70,
+    "y": 20
+  }
+}
+
+RESTORED CONFIG:
+{
+  "title": {
+    "text": "Test Project Title",
+    "x": 45,
+    "y": 92,
+    "size": 16,
+    "color": "#000000",
+    "font": "Arial",
+    "weight": "bold"
+  },
+  "xlabel": {
+    "text": "X Axis",
+    "x": 50,
+    "y": 8,
+    "size": 12,
+    "color": "#000000",
+    "font": "Arial",
+    "weight": "normal"
+  },
+  "ylabel": {
+    "text": "Y Axis",
+    "x": 8,
+    "y": 50,
+    "size": 12,
+    "color": "#000000",
+    "font": "Arial",
+    "weight": "normal",
+    "rotation": 90
+  },
+  "plot": {
+    "color": "#1f77b4",
+    "width": 2.0,
+    "start_row": 0,
+    "end_row": -1,
+    "x_col": "Focal Length",
+    "y_col": "Focal Length",
+    "label": "",
+    "x_file": "data.csv",
+    "y_file": "data.csv"
+  },
+  "xticks": {
+    "min": null,
+    "max": null,
+    "step": null,
+    "minor": null,
+    "visible": true,
+    "per_data": true
+  },
+  "yticks": {
+    "min": null,
+    "max": null,
+    "step": null,
+    "minor": null,
+    "visible": true,
+    "per_data": true
+  },
+  "xticks_data": {},
+  "yticks_data": {},
+  "canvas": {
+    "grid": true,
+    "facecolor": "#ffffff"
+  },
+  "legend": {
+    "show": true,
+    "location": "best",
+    "fontsize": 10,
+    "x": 70,
+    "y": 20
+  }
+}
+
+RESTORED FILENAMES: ['data.csv']

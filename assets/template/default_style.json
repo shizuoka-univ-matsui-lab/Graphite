@@ -1,0 +1,58 @@
+{
+  "figure": {
+    "figsize": [12, 9],
+    "dpi": 100
+  },
+  "font": {
+    "family": "Times New Roman",
+    "base_size": 35
+  },
+  "axes": {
+    "linewidth": 1.5,
+    "xlabel_offset": 10,
+    "ylabel_offset": 10
+  },
+  "plot": {
+    "default_linewidth": 3,
+    "default_markersize": 15
+  },
+  "ticks": {
+    "major": {
+      "length": 10,
+      "width": 2,
+      "pad": 10,
+      "direction": "in"
+    },
+    "minor": {
+      "length": 6,
+      "width": 1.5,
+      "direction": "in"
+    }
+  },
+  "colors": {
+    "colormap": "viridis",
+    "vmin": 0,
+    "vmax": 0.8
+  },
+  "markers": ["o", "s", "^", "D", "v", "<", ">", "p"],
+  "legend": {
+    "fontsize_offset": -10,
+    "location": "upper right",
+    "ncol": 1,
+    "frameon": true,
+    "edgecolor": "black",
+    "linewidth": 1.5
+  },
+  "spines": {
+    "linewidth": 2,
+    "visibility": {
+      "left": true,
+      "bottom": true,
+      "right": true,
+      "top": true
+    }
+  },
+  "grid": {
+    "enabled": false
+  }
+}

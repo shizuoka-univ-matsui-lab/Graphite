@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "C:\Users\user\OneDrive - Shizuoka University\1.python\Graphite\graphite\app.py", line 302, in load_project
+    if xf and xf in panel.x_file_combo['values']:
+AttributeError: 'EditorPanel' object has no attribute 'x_file_combo'

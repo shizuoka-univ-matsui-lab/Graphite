@@ -1,0 +1,10 @@
+[2026-02-13 00:42:19] Using project: c:\Users\user\OneDrive - Shizuoka University\1.python\Graphite\test\新しいフォルダー (2)\multi_plot1.graphite
+[2026-02-13 00:42:24] Project loaded into app
+[2026-02-13 00:42:24] Initial plots count: 2
+[2026-02-13 00:42:24] Plot 0: x_file=tek0001CH2.csv, y_file=tek0001CH2.csv, x_col=TIME, y_col=['CH2']
+[2026-02-13 00:42:24] Plot 1: x_file=tek0002CH2.csv, y_file=tek0002CH2.csv, x_col=TIME, y_col=[]
+[2026-02-13 00:42:24] Filled missing y_col for plot 1 with TIME
+[2026-02-13 00:42:24] Called refresh_all()
+[2026-02-13 00:42:24] Saved image to c:\Users\user\OneDrive - Shizuoka University\1.python\Graphite\gui_automation_output.png
+[2026-02-13 00:42:24] Added new empty plot at index 2
+[2026-02-13 00:42:25] Added new plot and synchronized columns with first plot

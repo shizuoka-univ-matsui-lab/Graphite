@@ -1,0 +1,111 @@
+{
+  "figure": {
+    "figsize": [12, 9],
+    "dpi": 100
+  },
+  "font": {
+    "family": "Times New Roman",
+    "base_size": 35
+  },
+  "title": {
+    "text": "Absorption vs F-number",
+    "x": 50,
+    "y": 95,
+    "size": 40,
+    "color": "#000000",
+    "font": "Times New Roman",
+    "weight": "bold",
+    "visible": true
+  },
+  "xlabel": {
+    "text": "F-number, -",
+    "x": 50,
+    "y": 8,
+    "size": 45,
+    "color": "#000000",
+    "font": "Times New Roman",
+    "weight": "normal",
+    "visible": true
+  },
+  "ylabel": {
+    "text": "Absorption Rate, %",
+    "x": 8,
+    "y": 50,
+    "size": 45,
+    "color": "#000000",
+    "font": "Times New Roman",
+    "weight": "normal",
+    "rotation": 90,
+    "visible": true
+  },
+  "plot": {
+    "x_col": "F-number",
+    "y_col": "Absorption Rate (%)",
+    "group_by": ["Pressure (MPa)", "Mode"],
+    "color_by": "Pressure (MPa)",
+    "marker_by": "Mode",
+    "mark_face": {
+      "single": "none",
+      "multi": "auto"
+    },
+    "colormap": "viridis",
+    "markers": ["o", "s", "^", "D"],
+    "linewidth": 3,
+    "markersize": 15,
+    "markeredgewidth": 2
+  },
+  "canvas": {
+    "grid": false,
+    "facecolor": "#ffffff"
+  },
+  "xticks": {
+    "min": 4,
+    "max": 14,
+    "step": 2,
+    "minor": null,
+    "visible": true,
+    "per_data": false
+  },
+  "yticks": {
+    "min": 0,
+    "max": 80,
+    "step": 20,
+    "minor": null,
+    "visible": true,
+    "per_data": false
+  },
+  "axes": {
+    "linewidth": 2,
+    "spines": {
+      "left": true,
+      "bottom": true,
+      "right": true,
+      "top": true,
+      "linewidth": 2
+    }
+  },
+  "ticks": {
+    "major": {
+      "length": 10,
+      "width": 2,
+      "pad": 10,
+      "direction": "in"
+    },
+    "minor": {
+      "length": 6,
+      "width": 1.5,
+      "direction": "in"
+    }
+  },
+  "legend": {
+    "show": true,
+    "location": "upper right",
+    "fontsize": 25,
+    "x": 92,
+    "y": 10,
+    "ncol": 1,
+    "frameon": true,
+    "edgecolor": "black",
+    "linewidth": 1.5
+  }
+}

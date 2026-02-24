@@ -1,0 +1,135 @@
+{
+  "config": {
+    "title": {
+      "text": "Title",
+      "x": 50,
+      "y": 95,
+      "size": 16,
+      "color": "#000000",
+      "font": "Arial",
+      "weight": "bold"
+    },
+    "xlabel": {
+      "text": "X Axis",
+      "x": 50,
+      "y": 3,
+      "size": 12,
+      "color": "#000000",
+      "font": "Arial",
+      "weight": "normal"
+    },
+    "ylabel": {
+      "text": "Y Axis",
+      "x": 5.666666666666667,
+      "y": 48.7434554973822,
+      "size": 12,
+      "color": "#000000",
+      "font": "Arial",
+      "weight": "normal",
+      "rotation": 90
+    },
+    "plot": {
+      "default_linewidth": 3,
+      "default_markersize": 15,
+      "x_col": "TIME",
+      "y_col": "CH2",
+      "x_file": "tek0001CH2.csv",
+      "y_file": "tek0001CH2.csv"
+    },
+    "xticks": {
+      "min": null,
+      "max": null,
+      "step": null,
+      "minor": 5,
+      "visible": true,
+      "per_data": true
+    },
+    "yticks": {
+      "min": null,
+      "max": 3.0,
+      "step": 0.5,
+      "minor": 4,
+      "visible": true,
+      "per_data": true
+    },
+    "xticks_data": {},
+    "yticks_data": {
+      "tek0001CH2.csv": {
+        "min": -1.0,
+        "max": 15.0
+      }
+    },
+    "canvas": {
+      "grid": true,
+      "facecolor": "#ffffff"
+    },
+    "legend": {
+      "fontsize_offset": -10,
+      "location": "upper right",
+      "ncol": 1,
+      "frameon": true,
+      "edgecolor": "black",
+      "linewidth": 1.5
+    },
+    "figure": {
+      "figsize": [
+        12,
+        9
+      ],
+      "dpi": 100
+    },
+    "font": {
+      "family": "Times New Roman",
+      "base_size": 35
+    },
+    "axes": {
+      "linewidth": 1.5,
+      "xlabel_offset": 10,
+      "ylabel_offset": 10
+    },
+    "ticks": {
+      "major": {
+        "length": 10,
+        "width": 2,
+        "pad": 10,
+        "direction": "in"
+      },
+      "minor": {
+        "length": 6,
+        "width": 1.5,
+        "direction": "in"
+      }
+    },
+    "colors": {
+      "colormap": "viridis",
+      "vmin": 0,
+      "vmax": 0.8
+    },
+    "markers": [
+      "o",
+      "s",
+      "^",
+      "D",
+      "v",
+      "<",
+      ">",
+      "p"
+    ],
+    "spines": {
+      "linewidth": 2,
+      "visibility": {
+        "left": true,
+        "bottom": true,
+        "right": true,
+        "top": true
+      }
+    },
+    "grid": {
+      "enabled": false
+    }
+  },
+  "files": [
+    "C:/Users/user/OneDrive - Shizuoka University/1.python/Graphite/test/新しいフォルダー (2)/tek0001CH2.csv",
+    "C:/Users/user/OneDrive - Shizuoka University/1.python/Graphite/test/data.csv"
+  ]
+}

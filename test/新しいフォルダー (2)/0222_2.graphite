@@ -1,0 +1,131 @@
+{
+  "config": {
+    "title": {
+      "text": "Title",
+      "x": 50,
+      "y": 95,
+      "size": 16,
+      "color": "#000000",
+      "font": "Arial",
+      "weight": "bold"
+    },
+    "xlabel": {
+      "text": "X Axis",
+      "x": 50,
+      "y": 8,
+      "size": 12,
+      "color": "#000000",
+      "font": "Arial",
+      "weight": "normal"
+    },
+    "ylabel": {
+      "text": "Y Axis",
+      "x": 8,
+      "y": 50,
+      "size": 12,
+      "color": "#000000",
+      "font": "Arial",
+      "weight": "normal",
+      "rotation": 90
+    },
+    "plot": {
+      "color": "#1f77b4",
+      "width": 2.0,
+      "start_row": 0,
+      "end_row": -1,
+      "x_col": "",
+      "y_col": [],
+      "label": "",
+      "colormap": "tab10"
+    },
+    "plots": [
+      {
+        "x_file": "tek0001CH2.csv",
+        "y_file": "tek0001CH2.csv",
+        "x_col": "TIME",
+        "y_col": [
+          "CH2"
+        ],
+        "label": "",
+        "color": "#1f77b4",
+        "width": 2.0,
+        "linestyle": "--",
+        "marker": "None",
+        "colormap": "tab10",
+        "is_locked": false,
+        "marker_size": 6.0,
+        "marker_facecolor": "auto",
+        "marker_edgecolor": "auto",
+        "marker_every": null,
+        "fill_alpha": 0.0
+      },
+      {
+        "x_file": "tek0002CH2.csv",
+        "y_file": "tek0002CH2.csv",
+        "x_col": "TIME",
+        "y_col": [
+          "CH2"
+        ],
+        "label": "",
+        "color": "#1f77b4",
+        "width": 2.0,
+        "linestyle": "-.",
+        "marker": "None",
+        "colormap": "tab10",
+        "is_locked": false,
+        "marker_size": 6.0,
+        "marker_facecolor": "auto",
+        "marker_edgecolor": "auto",
+        "marker_every": null,
+        "fill_alpha": 0.0
+      }
+    ],
+    "xticks": {
+      "min": null,
+      "max": null,
+      "step": null,
+      "minor": null,
+      "visible": true,
+      "per_data": true,
+      "direction": "in",
+      "labelsize": 10,
+      "scale": "linear",
+      "format": "plain"
+    },
+    "yticks": {
+      "min": null,
+      "max": null,
+      "step": null,
+      "minor": null,
+      "visible": true,
+      "per_data": true,
+      "direction": "in",
+      "labelsize": 10,
+      "scale": "linear",
+      "format": "plain"
+    },
+    "xticks_data": {},
+    "yticks_data": {},
+    "canvas": {
+      "grid": true,
+      "facecolor": "#ffffff",
+      "spine_top": true,
+      "spine_right": true,
+      "spine_left": true,
+      "spine_bottom": true,
+      "spine_width": 1.0,
+      "figwidth": 6.0,
+      "figheight": 5.0
+    },
+    "legend": {
+      "show": false,
+      "location": "best",
+      "fontsize": 10
+    },
+    "annotations": []
+  },
+  "files": [
+    "C:/Users/user/OneDrive - Shizuoka University/1.python/Graphite/test/新しいフォルダー (2)/tek0001CH2.csv",
+    "C:/Users/user/OneDrive - Shizuoka University/1.python/Graphite/test/新しいフォルダー (2)/tek0002CH2.csv"
+  ]
+}

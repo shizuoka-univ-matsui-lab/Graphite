@@ -1,0 +1,14 @@
+Focal Length,Set %,Pressure (MPa),Mode,Absorption Rate (%)
+f75,25%,1.2,single,16.23
+f75,25%,1,single,12.78
+f75,25%,0.8,single,8.11
+f75,100%,1.2,multi,49.94
+f75,100%,1,multi,56.49
+f75,100%,0.8,multi,36.95
+f100,25%,1.2,single,32.39
+f100,100%,1.2,multi,59.27
+f100,100%,1,multi,56.13
+f100,100%,0.8,multi,30.17
+f150,100%,1.2,multi,34.5
+f150,100%,1,multi,28.99
+f150,100%,0.8,multi,11.74

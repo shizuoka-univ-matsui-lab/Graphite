@@ -1,0 +1,107 @@
+{
+  "config": {
+    "title": {
+      "text": "Title",
+      "x": 50,
+      "y": 95,
+      "size": 16,
+      "color": "#000000",
+      "font": "Arial",
+      "weight": "bold"
+    },
+    "xlabel": {
+      "text": "X Axis",
+      "x": 50,
+      "y": 8,
+      "size": 12,
+      "color": "#000000",
+      "font": "Arial",
+      "weight": "normal"
+    },
+    "ylabel": {
+      "text": "Y Axis",
+      "x": 8,
+      "y": 50,
+      "size": 12,
+      "color": "#000000",
+      "font": "Arial",
+      "weight": "normal",
+      "rotation": 90
+    },
+    "plot": {
+      "color": "#1f77b4",
+      "width": 2.0,
+      "start_row": 0,
+      "end_row": -1,
+      "x_col": "",
+      "y_col": [],
+      "label": "",
+      "colormap": "tab10"
+    },
+    "plots": [
+      {
+        "x_file": "tek0001CH2.csv",
+        "y_file": "tek0001CH2.csv",
+        "x_col": "TIME",
+        "y_col": [],
+        "label": "",
+        "color": "#8000ff",
+        "width": 2.0,
+        "colormap": "tab10",
+        "is_locked": true
+      },
+      {
+        "x_file": "tek0002CH2.csv",
+        "y_file": "tek0002CH2.csv",
+        "x_col": "TIME",
+        "y_col": [
+          "CH2"
+        ],
+        "label": "",
+        "color": "#000000",
+        "width": 2.0,
+        "colormap": "tab10",
+        "is_locked": false
+      }
+    ],
+    "xticks": {
+      "min": null,
+      "max": null,
+      "step": null,
+      "minor": null,
+      "visible": true,
+      "per_data": true
+    },
+    "yticks": {
+      "min": null,
+      "max": null,
+      "step": null,
+      "minor": null,
+      "visible": true,
+      "per_data": true
+    },
+    "xticks_data": {},
+    "yticks_data": {},
+    "canvas": {
+      "grid": true,
+      "facecolor": "#ffffff"
+    },
+    "legend": {
+      "show": false,
+      "location": "best",
+      "fontsize": 10
+    },
+    "text_1": {
+      "text": "New Text",
+      "x": 50,
+      "y": 50,
+      "size": 12,
+      "color": "#000000",
+      "font": "Arial"
+    }
+  },
+  "files": [
+    "C:/Users/user/OneDrive - Shizuoka University/1.python/Graphite/test/新しいフォルダー (2)/tek0001CH2.csv",
+    "C:/Users/user/OneDrive - Shizuoka University/1.python/Graphite/test/新しいフォルダー (2)/tek0002CH2.csv"
+  ]
+}
